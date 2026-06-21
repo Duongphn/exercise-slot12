@@ -1,0 +1,26 @@
+.animal-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 0.75rem 0;
+  max-width: 360px;
+  text-align: left;
+}
+
+.animal-card h3 {
+  margin: 0 0 0.25rem;
+}
+
+.animal-card .scientific-name {
+  font-style: italic;
+  color: #888;
+  margin: 0 0 0.5rem;
+}
+
+.animal-card p {
+  margin: 0.25rem 0;
+}
+
+.animal-card button {
+  margin-top: 0.5rem;
+}
